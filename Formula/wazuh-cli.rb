@@ -5,21 +5,21 @@
 class WazuhCli < Formula
   desc "AI-agent-first CLI for the Wazuh Server API"
   homepage "https://github.com/ba0f3/wazuh-cli"
-  version "0.1.9"
+  version "0.1.10"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ba0f3/wazuh-cli/releases/download/v0.1.9/wazuh-cli_Darwin_x86_64.tar.gz"
-      sha256 "f21eb5df1b17464b4c71a5a2445ef1779ae6196ad60dc4451de8c78d189f3a27"
+      url "https://github.com/ba0f3/wazuh-cli/releases/download/v0.1.10/wazuh-cli_Darwin_x86_64.tar.gz"
+      sha256 "f395c8f3795528010eb96b2b9929e98039d2f11fa3a2775b1b1b0896a1b80d15"
 
       define_method(:install) do
         bin.install "wazuh-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ba0f3/wazuh-cli/releases/download/v0.1.9/wazuh-cli_Darwin_arm64.tar.gz"
-      sha256 "dc53a7f15eba3704d1c7bfef38df603e584f93924ca860246778f42810929be9"
+      url "https://github.com/ba0f3/wazuh-cli/releases/download/v0.1.10/wazuh-cli_Darwin_arm64.tar.gz"
+      sha256 "b22b535c04c0f09f9cad9dd9c01e18041e60d1205b38973d4e039b6b5ac9cce5"
 
       define_method(:install) do
         bin.install "wazuh-cli"
@@ -29,15 +29,15 @@ class WazuhCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ba0f3/wazuh-cli/releases/download/v0.1.9/wazuh-cli_Linux_x86_64.tar.gz"
-      sha256 "f4dd5aada7ae115fca95a352c65ff6811d303189be38396854b7aac893a2d3c6"
+      url "https://github.com/ba0f3/wazuh-cli/releases/download/v0.1.10/wazuh-cli_Linux_x86_64.tar.gz"
+      sha256 "fe4272d6014df9d4c9d6fab348cea3ce5e1a1916f58145fd52e2f1ca217dd8b9"
       define_method(:install) do
         bin.install "wazuh-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ba0f3/wazuh-cli/releases/download/v0.1.9/wazuh-cli_Linux_arm64.tar.gz"
-      sha256 "3d0aa95dd1bd50604275d2632a32deee223c6827ed8c171e84d7887d951fdf47"
+      url "https://github.com/ba0f3/wazuh-cli/releases/download/v0.1.10/wazuh-cli_Linux_arm64.tar.gz"
+      sha256 "d37495d2ba6f2c01880dff80904d7ade05082d831dc64e4caa90f9dd6c71aaec"
       define_method(:install) do
         bin.install "wazuh-cli"
       end
